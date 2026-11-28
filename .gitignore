@@ -1,0 +1,30 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets (never commit these)
+.env
+.env.*
+
+# Dependencies and build output (if you add npm or a bundler later)
+node_modules/
+dist/
+.cache/
+
+# Netlify local data
+.netlify/
+
+# Scratch files
+*.bak
+*.tmp
+*-backup.*
